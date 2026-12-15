@@ -1,0 +1,178 @@
+/* Notes page */
+.empty-notes {
+	background: #ffffff;
+	border-radius: 16px;
+	margin-top: 30px;
+}
+
+.empty-icon {
+	font-size: 3rem;
+}
+
+/* Notes grid cards */
+.note-card {
+	position: relative;
+	display: flex;
+	flex-direction: column;
+	height: 100%;
+	padding: 24px;
+	background: #ffffff;
+	border: 1px solid #e9edf3;
+	border-radius: 16px;
+	box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+	transition:
+		transform 0.25s ease,
+		box-shadow 0.25s ease;
+}
+
+.note-card:hover {
+	transform: translateY(-4px);
+	box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+/* Card header */
+.note-card-header {
+	display: flex;
+	justify-content: space-between;
+	align-items: flex-start;
+	gap: 12px;
+	margin-bottom: 20px;
+}
+
+.note-heading {
+	flex: 1;
+	min-width: 0;
+}
+
+.note-title {
+	color: #1e293b;
+	font-size: 1.15rem;
+	font-weight: 700;
+	line-height: 1.4;
+	overflow-wrap: anywhere;
+}
+
+/* Delete button */
+.delete-note-btn {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	flex-shrink: 0;
+	width: 34px;
+	height: 34px;
+	padding: 0;
+
+	border: none;
+	border-radius: 8px;
+	background: transparent;
+	color: #94a3b8;
+
+	font-size: 23px;
+	font-weight: 400;
+	line-height: 1;
+	cursor: pointer;
+
+	transition: all 0.2s ease;
+}
+
+.delete-note-btn:hover {
+	background-color: #fee2e2;
+	color: #dc2626;
+}
+
+.delete-note-btn:active {
+	transform: scale(0.92);
+}
+
+/* Description */
+.note-description {
+	color: #64748b;
+	font-size: 0.95rem;
+	line-height: 1.7;
+	overflow-wrap: anywhere;
+	white-space: pre-wrap;
+	flex-grow: 1;
+}
+
+/* Priority badges */
+.priority-badge,
+.status-badge {
+	display: inline-block;
+	width: fit-content;
+	padding: 6px 11px;
+	border-radius: 20px;
+	font-size: 0.75rem;
+	font-weight: 600;
+	text-transform: capitalize;
+}
+
+.priority-high {
+	background: #fee2e2;
+	color: #dc2626;
+}
+
+.priority-medium {
+	background: #fef3c7;
+	color: #d97706;
+}
+
+.priority-low {
+	background: #dcfce7;
+	color: #16a34a;
+}
+
+/* Status badges */
+.status-completed {
+	background: #dcfce7;
+	color: #15803d;
+}
+
+.status-pending {
+	background: #e0f2fe;
+	color: #0369a1;
+}
+
+.status-in-progress {
+	background: #ede9fe;
+	color: #7c3aed;
+}
+
+/* Card footer */
+.note-footer {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	margin-top: 20px;
+	padding-top: 16px;
+	border-top: 1px solid #f1f5f9;
+}
+
+.update-note-btn {
+	background: #2563eb;
+	color: #fff;
+	border: none;
+	border-radius: 8px;
+	padding: 8px 16px;
+	font-size: 0.85rem;
+	font-weight: 600;
+	cursor: pointer;
+	transition:
+		background 0.2s ease,
+		transform 0.2s ease;
+}
+
+.update-note-btn:hover {
+	background: #54b9e2;
+	transform: translateY(-1px);
+}
+
+/* Responsive adjustments */
+@media (max-width: 576px) {
+	.note-card {
+		padding: 20px;
+	}
+
+	.note-title {
+		font-size: 1.05rem;
+	}
+}

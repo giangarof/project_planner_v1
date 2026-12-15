@@ -1,0 +1,68 @@
+.app-navbar {
+	background: #111827;
+	padding: 14px 0;
+	border-bottom: 1px solid #263244;
+}
+
+.app-navbar .navbar-brand {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	color: #f8fafc;
+	font-size: 1.3rem;
+	letter-spacing: -0.5px;
+}
+
+.brand-mark {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: 36px;
+	height: 36px;
+	background: #4f46e5;
+	border-radius: 9px;
+	color: white;
+	font-size: 1.1rem;
+}
+
+.app-navbar .nav-link {
+	color: #aeb9ca;
+	font-weight: 500;
+	padding: 9px 14px !important;
+	border-radius: 7px;
+	transition: 0.2s ease;
+}
+
+.app-navbar .nav-link:hover {
+	color: white;
+	background: #263244;
+}
+
+.app-navbar .nav-link.active {
+	color: white;
+	background: #3730a3;
+}
+
+.app-offcanvas {
+	background: #111827;
+	color: white;
+}
+
+.app-offcanvas .offcanvas-title {
+	font-weight: 700;
+}
+
+@media (max-width: 991.98px) {
+	.app-offcanvas .offcanvas-body {
+		display: flex;
+		flex-direction: column;
+	}
+
+	.app-offcanvas .navbar-nav {
+		gap: 8px;
+	}
+
+	.app-offcanvas .d-flex {
+		flex-direction: column;
+	}
+}
